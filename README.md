@@ -2,34 +2,21 @@
   <img src="./banner.svg" alt="Infinguis" width="100%" />
 </div>
 
-<h1 align="center">Dominic &middot; <code>Infinguis</code> 🐍♾️</h1>
-
-<p align="center">
-Computer Science student @ University of Lagos &middot; penetration tester in training
-</p>
+<h1 align="center">Hi, I'm Dominic 👋</h1>
+<p align="center"><code>Infinguis</code> 🐍♾️ &middot; penetration tester in training</p>
 
 ---
 
-```js
-const infinguis = {
-  studies:  "computer science @ UNILAG",
-  focus:    "cybersecurity / penetration testing",
-  learning: ["python", "→ rust"],
-  building: "The Vault — a CLI password manager",
-  mindset:  "endless curiosity, one loop at a time",
-};
-```
+### About
+I'm on a focused journey into **cybersecurity and penetration testing**, building my own security tools along the way and shipping them in public.
 
 ### 🔧 Currently
-- 🐍 Going deep on **Python** and building my own security tools
+- 🐍 Going deep on **Python** (then **Rust**)
 - 🔐 Learning the fundamentals of **penetration testing**
-- 🧩 Shipping small projects in public — one commit at a time
+- 🧩 Building small security projects — one commit at a time
 
-### 📌 Pinned
+### 📌 Projects
 - **The Vault** — a command-line password manager that stores logins, rates password strength, and masks saved passwords
-
-### 📫 Find me
-- GitHub: [@infinguis](https://github.com/infinguis)
 
 ---
 
